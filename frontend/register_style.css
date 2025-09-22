@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* universal selector */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+  /* border: .1rem solid black; */
+}
+:root{
+  --lead: #ffba6a;
+  --gold-finger: #db6e00;
+  --eye-ball: #FFFDF7;
+  --hint-yellow: #FCF1CC;
+  --pure-white: #FFF;
+}
+body{
+  background: var(--hint-yellow);
+}
+a{
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: var(--gold-finger)
+}
+.gap-1{
+  gap: 1rem;
+}
+.gap-3{
+  gap: 2rem;
+}
+.navbar{
+  min-height: 9vh;
+  display: flex;
+  /* justify-content: space-between; */
+}
+.navlist{
+    display: flex;
+  list-style: none;
+  align-items: center;
+  justify-content: center;
+}
+.logo{
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--gold-finger);
+}
+content{
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+.middle{
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+}
+/* Footer Styling  */
+.footer-container{
+  margin: auto;
+  padding-block: 1.5rem;
+  background-color: var(--lead);
+  align-items: center;
+  justify-content: center;
+}
+h3{
+  align-items: center;
+  justify-content: center;
+}
+
+/* Login Styling */
+.login-container{
+  align-items: center;
+  justify-content: center;
+  display: grid;
+  padding: 3rem;
+  margin: 4rem;
+  border-color: black;
+}
+form {
+  padding: 5px;
+  padding: 12px 20px;
+  margin: 8px 0;
+}
+.form-control{
+    display: grid;
+}
+
+.btn{
+  display: inline-block;
+  padding: .4rem .6rem;
+  background: var(--gold-finger);
+  border-radius: .5rem;
+  font-size: 1rem;
+  color: var(--pure-white);
+  box-shadow: rgb(0,0,0,0.5) 0 2px 1px;
+  transition: .2s ease-in-out;
+}
+.btn:hover{
+  background: green;
+}

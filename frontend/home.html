@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khan's Kitchen Menu</title>
+  <link rel="stylesheet" href="shop_khan.css">
+</head>
+<body>
+
+  <header>
+    <h2>Khan’s Kitchen - Menu</h2>
+  </header>
+
+  <main class="container">
+    <div class="menu-list">
+      <!-- Example Menu Item -->
+      <div class="menu-card" data-id="1" data-name="Chicken Biryani" data-price="180">
+        <img src="assets/images/biryani.jpg" alt="Chicken Biryani">
+        <h4>Chicken Biryani</h4>
+        <p>৳180</p>
+        <div class="qty-control">
+          <button class="decrease">-</button>
+          <span class="qty">0</span>
+          <button class="increase">+</button>
+        </div>
+      </div>
+
+      <!-- Copy this block to make 20 items -->
+      <div class="menu-card" data-id="2" data-name="Beef Curry" data-price="200">
+        <img src="assets/images/beef.jpg" alt="Beef Curry">
+        <h4>Beef Curry</h4>
+        <p>৳200</p>
+        <div class="qty-control">
+          <button class="decrease">-</button>
+          <span class="qty">0</span>
+          <button class="increase">+</button>
+        </div>
+      </div>
+      <!-- Add 18 more items -->
+    </div>
+  </main>
+
+  <!-- Cart Sidebar -->
+  <aside class="cart">
+    <h4>Your Cart</h4>
+    <div id="cart-items"></div>
+    <p id="cart-total">Total: ৳0</p>
+    <form action="../backend/cart.php" method="POST">
+      <input type="hidden" name="orderData" id="orderData">
+      <button type="submit" class="checkout-btn">Checkout</button>
+    </form>
+  </aside>
+
+  <script src="cart.js"></script>
+</body>
+</html>
